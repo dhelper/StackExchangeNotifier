@@ -1,8 +1,10 @@
-﻿using FakeItEasy;
+using FakeItEasy;
 
 using NUnit.Framework;
 using StackExchangeClient;
 using System.Threading.Tasks;
+using NUnit.Framework.Legacy;
+
 
 namespace StackExchangeClientTests
 {
